@@ -39,6 +39,15 @@ This is where fmIDE will be documented.
 
 # fmIDE Setup
 
+- Grant [Full Access] users permission to run fmpurls:
+  - Go to File > Manage > Manage Security
+  - Press [Advanced Settings…]
+  - Navigate to the [Extended Privileges] panel
+  - Double click the fmurlscript entry
+  - Select [X] On for the [Full Access] Privilege Set
+
+Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
+
 [TO DO]
 
 # Calling fmIDE
