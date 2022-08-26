@@ -54,6 +54,27 @@ Note: In fm19.5.2 or greater, due to the heightened security measures, you will 
 
 [TO DO]
 
+You can call the fmIDE script
+
+- directly
+- by name
+- by fmp-url
+
+Here are some exmaple fmpurls.
+
+Maybe you have already seen fmpurls to run scripts?
+
+  - [RUN the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=Find%20Rabbits)
+    - fmp19://$/FileA?script=Find%20Rabbits
+  - [RUN the script "Open URL" in "FileA"](fmp19://$/FileA?script=Open%20URL)
+    - fmp19://$/FileA?script=Open%20URL
+
+With fmIDE you can EDIT scripts
+  - [EDIT the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits)
+    - fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits
+  - [EDIT the script "Open URL" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3)
+    - fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3
+
 # fmIDE Actions
 
 fmIDE runs fmIDE-actions
